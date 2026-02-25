@@ -1,13 +1,13 @@
-1️⃣ Clone the Repository
-git clone [https://github.com/your-username/your-repo.git](https://github.com/minukusunilkumar1910/CMS.git)
-cd your-repo
-2️⃣ Install Dependencies
-npm install
-3️⃣ Run Development Server
-npm run dev
-
-The app will run on:
-
+1️⃣ Clone the Repository <br>
+git clone [https://github.com/your-username/your-repo.git](https://github.com/minukusunilkumar1910/CMS.git)<br>
+cd your-repo<br>
+2️⃣ Install Dependencies<br>
+npm install<br>
+3️⃣ Run Development Server<br>
+npm run dev<br>
+<br>
+The app will run on:<br>
+<br>
 http://localhost:5173
 <!--
 Always Pull Latest Code First
