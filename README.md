@@ -1,5 +1,5 @@
 1️⃣ Clone the Repository
-git clone https://github.com/your-username/your-repo.git
+git clone [https://github.com/your-username/your-repo.git](https://github.com/minukusunilkumar1910/CMS.git)
 cd your-repo
 2️⃣ Install Dependencies
 npm install
