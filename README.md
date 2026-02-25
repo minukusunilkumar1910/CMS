@@ -1,16 +1,50 @@
-# React + Vite
+1️⃣ Clone the Repository
+git clone https://github.com/your-username/your-repo.git
+cd your-repo
+2️⃣ Install Dependencies
+npm install
+3️⃣ Run Development Server
+npm run dev
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The app will run on:
 
-Currently, two official plugins are available:
+http://localhost:5173
+<!--
+Always Pull Latest Code First
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Before starting any work:
 
-## React Compiler
+git checkout main
+git pull origin main
+🔹 Create a New Branch
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Branch name format:
 
-## Expanding the ESLint configuration
+feature/feature-name
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Example:
+
+git checkout -b feature/login-page
+🔹 After Completing Work
+git add .
+git commit -m "Add login page"
+git push origin feature/login-page
+🔹 Create Pull Request
+
+Go to GitHub repository
+
+Click Compare & Pull Request
+
+Add description
+
+Click Create Pull Request
+
+After review → Merge
+
+🔹 After Merge (VERY IMPORTANT)
+git checkout main
+git pull origin main
+
+Then delete your branch:
+
+git branch -d feature/login-page -->
