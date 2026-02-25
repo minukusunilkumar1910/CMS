@@ -2,7 +2,7 @@ import Navbar from "../components/Navbar";
 import BranchCard from "../components/BranchCard";
 
 function Landing() {
-  const branches = ["CSE", "ECE", "EEE", "MECH", "CIVIL", "CSM"];
+  const branches = ["CSC", "ECE", "EEE", "MECH", "CIVIL", "CSM","Cyber"];
 
   return (
     <>
