@@ -1,12 +1,9 @@
-import { Link } from "react-router-dom";
 
 function Navbar() {
   return (
     <nav style={styles.nav}>
    <h2 style={{ color: "#1e88e5" }}>College Document Hub</h2>
-      <Link to="/login">
-        <button className="btn btn-primary">Admin Login</button>
-      </Link>
+    
     </nav>
   );
 }

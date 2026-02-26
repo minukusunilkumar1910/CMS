@@ -7,9 +7,9 @@ function App() {
   return (
     <Router>
       <Routes>
-        <Route path="/" element={<Landing />} />
+        <Route path="/" element={<Login />} />
         <Route path="/branch/:branchName" element={<BranchView />} />
-        <Route path="/login" element={<Login />} />
+        <Route path="/Landing" element={<Landing />} />
       </Routes>
     </Router>
   );
