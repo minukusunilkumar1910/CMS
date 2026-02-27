@@ -1,21 +1,4 @@
-// import { Link } from "react-router-dom";
-
-// function Login() {
-//   return (
-//     <div className="container" style={{ marginTop: "100px" }}>
-//       <h2>Admin Login</h2>
-//       <p>Login form will be implemented next.</p>
-//         <Link to="/Landing">
-//         <button className="btn btn-primary">Login to Landing Page</button>
-//       </Link>
-//     </div>
-//   );
-// }
-
-// export default Login;
-
-
-import { useState } from "react";
+ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { Link } from "react-router-dom";
 
@@ -142,7 +125,7 @@ const styles = {
   },
   select: {
   width: "100%",
-  height: "45px",        // Fixed height
+  height: "45px",        
   padding: "10px",
   margin: "10px 0",
   borderRadius: "6px",
