@@ -1,6 +1,6 @@
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Landing from "./pages/Landing";
-import BranchView from "./pages/BranchView";
+import BranchPage from "./pages/BranchPage";
 import Login from "./pages/Login";
 
 function App() {
@@ -8,7 +8,7 @@ function App() {
     <Router>
       <Routes>
         <Route path="/" element={<Login />} />
-        <Route path="/branch/:branchName" element={<BranchView />} />
+        <Route path="/branch/:branchName" element={<BranchPage />} />
         <Route path="/landing" element={<Landing />} />
       </Routes>
     </Router>
