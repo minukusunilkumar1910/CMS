@@ -123,20 +123,6 @@ const styles = {
     boxShadow: "0 10px 25px rgba(0,0,0,0.25)",
     textAlign: "center",
   },
-<<<<<<< HEAD
-=======
-  select: {
-  width: "100%",
-  height: "45px",        
-  padding: "10px",
-  margin: "10px 0",
-  borderRadius: "6px",
-  border: "1px solid #ccc",
-  fontSize: "14px",
-  boxSizing: "border-box",
-  appearance: "none",    // Prevent browser auto resize
-},
->>>>>>> 3e95c7ab3f53b48924495cbb14c3149eab413bac
   title: {
     marginBottom: "20px",
     color: "#2a5298",

@@ -1,6 +1,7 @@
 import Navbar from "../components/Navbar";
 import HeroSection from "../components/HeroSection";
 import PdfCard from "../components/PdfCard";
+import Footer from "../components/footer";
 import "../styles/landing.css";
 
 function Landing() {
@@ -42,7 +43,11 @@ function Landing() {
             <PdfCard key={index} title={pdf} />
           ))}
         </div>
+        
       </section>
+
+   <Footer/>
+      
     </>
   );
 }
