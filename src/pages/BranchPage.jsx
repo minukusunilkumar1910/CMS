@@ -29,59 +29,7 @@ function BranchPage() {
     <>
       <Navbar />
 
-      <div className="branch-wrapper">
-
-        {/* HERO SECTION */}
-        <div className="branch-hero">
-          <h1>{branchName?.toUpperCase()} Study Materials</h1>
-          <p>Browse and download curated academic PDFs for your branch.</p>
-
-          <div className="branch-search">
-            <FiSearch className="branch-search-icon" />
-            <input
-              type="text"
-              placeholder="Search documents..."
-              value={search}
-              onChange={(e) => setSearch(e.target.value)}
-            />
-          </div>
-        </div>
-
-        {/* FILTER BAR */}
-        <div className="filter-bar">
-          <button
-            className={`tag-btn ${selectedTag === "" ? "active" : ""}`}
-            onClick={() => setSelectedTag("")}
-          >
-            All
-          </button>
-
-          {tags.map((tag) => (
-            <button
-              key={tag}
-              className={`tag-btn ${selectedTag === tag ? "active" : ""}`}
-              onClick={() => setSelectedTag(tag)}
-            >
-              {tag}
-            </button>
-          ))}
-        </div>
-
-        {/* PDF GRID */}
-        {/* PDF GRID */}
-        <div className="pdf-grid">
-          {filteredPDFs.length > 0 ? (
-            filteredPDFs.map((pdf) => (
-              <PdfCard key={pdf.id} pdf={pdf} />
-            ))
-          ) : (
-            <div className="no-results">
-              No documents found.
-            </div>
-          )}
-        </div>
-
-      </div>
+      
     </>
   );
 }
