@@ -1,0 +1,87 @@
+.slide-card {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #e4e6ef;
+  overflow: hidden;
+  width: 260px;
+  min-width: 260px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.slide-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Thumbnail */
+.slide-thumbnail {
+  position: relative;
+  height: 150px;
+  overflow: hidden;
+  border-bottom: 1px solid #eee;
+}
+
+.slide-thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* PPT badge */
+.file-badge {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background: #3b3566;
+  color: white;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+/* Content */
+.slide-content {
+  padding: 16px;
+}
+
+.slide-title {
+  font-size: 16px;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #222;
+}
+
+.slide-author {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 12px;
+}
+
+.slide-author span {
+  font-weight: 500;
+  color: #333;
+}
+
+.slide-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  color: #666;
+}
+
+/* Bookmark */
+.bookmark-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  color: #666;
+  transition: 0.2s ease;
+}
+
+.bookmark-btn:hover {
+  color: #3b3566;
+}

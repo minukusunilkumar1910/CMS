@@ -123,31 +123,17 @@ const styles = {
     boxShadow: "0 10px 25px rgba(0,0,0,0.25)",
     textAlign: "center",
   },
-  select: {
-  width: "100%",
-  height: "45px",        
-  padding: "10px",
-  margin: "10px 0",
-  borderRadius: "6px",
-  border: "1px solid #ccc",
-  fontSize: "14px",
-  boxSizing: "border-box",
-  appearance: "none",    // Prevent browser auto resize
-},
   title: {
     marginBottom: "20px",
     color: "#2a5298",
   },
- input: {
-  width: "100%",
-  height: "45px",       // Same fixed height
-  padding: "10px",
-  margin: "10px 0",
-  borderRadius: "6px",
-  border: "1px solid #ccc",
-  fontSize: "14px",
-  boxSizing: "border-box",
-},
+  input: {
+    width: "100%",
+    padding: "10px",
+    margin: "10px 0",
+    borderRadius: "6px",
+    border: "1px solid #ccc",
+  },
   button: {
     width: "100%",
     padding: "10px",
