@@ -10,8 +10,7 @@ function HeroSection() {
         </h1>
 
         <p>
-          Discover, explore, and download academic materials
-          across all branches in your college.
+          Discover new things
         </p>
 
         <div className="hero-buttons">
