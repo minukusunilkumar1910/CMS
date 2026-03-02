@@ -127,42 +127,19 @@ body {
   gap: 30px;
 }
 
-/* ================= PDF CARD ================= */
+ 
 
-.pdf-card {
-  background: white;
-  padding: 25px;
-  border-radius: 18px;
-  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
-  transition: 0.3s ease;
+@media (max-width: 768px) {
+  .hero {
+    padding: 60px 20px;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 37px;
+  }
+
+  .section {
+    padding: 40px 20px;
+  }
 }
-
-.pdf-card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
-}
-
-.pdf-thumbnail {
-  height: 140px;
-  background: linear-gradient(135deg, #ddd, #f3f4f6);
-  border-radius: 10px;
-  margin-bottom: 15px;
-}
-
-.pdf-card button {
-  margin-top: 10px;
-  width: 100%;
-  background: #312e81;
-  color: white;
-  border: none;
-  padding: 10px;
-  border-radius: 8px;
-  cursor: pointer;
-  transition: 0.3s;
-}
-
-.pdf-card button:hover {
-  background: #1e1b4b;
-}
-
-
