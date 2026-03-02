@@ -10,7 +10,7 @@ function HeroSection() {
         </h1>
 
         <p>
-          Discover
+          Discover new things
         </p>
 
         <div className="hero-buttons">
