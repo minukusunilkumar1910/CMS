@@ -1,11 +1,11 @@
 import Navbar from "../components/Navbar";
 import HeroSection from "../components/HeroSection";
-import PdfCard from "../components/PdfCard";
 import Footer from "../components/footer";
+import Herobox from "../components/Herobox";
+import SlidesSection from "../components/SlidesSection";
 import "../styles/landing.css";
 
 function Landing() {
-
   const latestPdfs = [
     "Java Programming Notes",
     "DBMS Complete Guide",
@@ -24,30 +24,21 @@ function Landing() {
     <>
       <Navbar />
       <HeroSection />
-
+      <Herobox />
       {/* Latest PDFs */}
-      <section className="section">
-        <h2>Latest Uploads</h2>
-        <div className="card-grid">
-          {latestPdfs.map((pdf, index) => (
-            <PdfCard key={index} title={pdf} />
-          ))}
-        </div>
-      </section>
+      <SlidesSection
+        title="Latest Uploads"
+        subtitle="Fresh presentations added recently"
+        data={latestPdfs}
+      />
 
-      {/* Top Searched PDFs */}
-      <section className="section">
-        <h2>Top Searched</h2>
-        <div className="card-grid">
-          {topSearched.map((pdf, index) => (
-            <PdfCard key={index} title={pdf} />
-          ))}
-        </div>
-        
-      </section>
+      <SlidesSection
+        title="Top Searched"
+        subtitle="Most viewed & trending presentations"
+        data={topSearched}
+      />
 
-   <Footer/>
-      
+      <Footer />
     </>
   );
 }

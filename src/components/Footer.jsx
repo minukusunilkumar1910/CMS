@@ -1,110 +1,64 @@
-// import { useState } from "react";
+import { FaFacebookF, FaTwitter, FaInstagram, FaLinkedinIn } from "react-icons/fa";
+import { NavLink } from "react-router-dom";
 import "../styles/footer.css";
 
-// function Footer() {
-//   const [language, setLanguage] = useState("English");
-
-//   return (
-//     <footer className="footer">
-//       <div className="footer-top">
-//         <div className="footer-links">
-//           <p>About</p>
-//           <p>Support</p>
-//           <p>Terms</p>
-//           <p>Privacy</p>
-//           <p>Copyright</p>
-//           <p>Your Privacy Choices</p>
-//         </div>
-
-//         {/* Language Dropdown */}
-//        <select
-//             className={`language-select ${language !== "English" ? "active" : ""}`}
-//             value={language}
-//             onChange={(e) => setLanguage(e.target.value)}
-//             >
-//           <option>English</option>
-//           <option>Hindi</option>
-//           <option>Tamil</option>
-//           <option>Telugu</option>
-//         </select>
-//       </div>
-
-//       <hr />
-
-//       <p className="copyright">
-//         © 2026 Slideshare from CMD
-//       </p>
-//     </footer>
-//   );
-// }
-
-// export default Footer;
-
-import { useState, useRef, useEffect } from "react";
-
 function Footer() {
-  const [isOpen, setIsOpen] = useState(false);
-  const [language, setLanguage] = useState("English");
-  const dropdownRef = useRef(null);
-
-  const languages = ["English", "Hindi", "Tamil", "Telugu"];
-
-  useEffect(() => {
-    function handleClickOutside(event) {
-      if (dropdownRef.current && !dropdownRef.current.contains(event.target)) {
-        setIsOpen(false);
-      }
-    }
-    document.addEventListener("mousedown", handleClickOutside);
-    return () => document.removeEventListener("mousedown", handleClickOutside);
-  }, []);
-
   return (
     <footer className="footer">
-      <div className="footer-top">
+      <div className="footer-container">
 
-        <div className="footer-links">
-          <span>About</span>
-          <span>Support</span>
-          <span>Terms</span>
-          <span>Privacy</span>
-          <span>Copyright</span>
+        {/* Brand Section */}
+        <div className="footer-brand">
+          <h2>PDFVault</h2>
+          <p>
+            Discover, share and explore thousands of presentations
+            and academic resources across all branches.
+          </p>
+
+          <div className="social-icons">
+            <a href="#"><FaFacebookF /></a>
+            <a href="#"><FaTwitter /></a>
+            <a href="#"><FaInstagram /></a>
+            <a href="#"><FaLinkedinIn /></a>
+          </div>
         </div>
 
-        <div className="dropdown" ref={dropdownRef}>
-          <div
-            className="dropdown-btn"
-            onClick={() => setIsOpen(!isOpen)}
-          >
-            {language}
-          </div>
+        {/* Quick Links */}
+        <div className="footer-links">
+          <h4>Quick Links</h4>
+          <NavLink to="/">Home</NavLink>
+          <NavLink to="/about">About</NavLink>
+          <NavLink to="/upload">Upload</NavLink>
+          <NavLink to="/contact">Contact</NavLink>
+        </div>
 
-          {isOpen && (
-            <ul className="dropdown-menu">
-              {languages.map((lang) => (
-                <li
-                  key={lang}
-                  onClick={() => {
-                    setLanguage(lang);
-                    setIsOpen(false);
-                  }}
-                >
-                  {lang}
-                </li>
-              ))}
-            </ul>
-          )}
+        {/* Branches */}
+        <div className="footer-links">
+          <h4>Branches</h4>
+          <NavLink to="/branch/computer-science">Computer Science</NavLink>
+          <NavLink to="/branch/mechanical">Mechanical</NavLink>
+          <NavLink to="/branch/electrical">Electrical</NavLink>
+          <NavLink to="/branch/civil">Civil</NavLink>
+        </div>
+
+        {/* Newsletter */}
+        <div className="footer-newsletter">
+          <h4>Subscribe</h4>
+          <p>Get updates on latest uploads.</p>
+
+          <div className="newsletter-input">
+            <input type="email" placeholder="Enter your email" />
+            <button>Subscribe</button>
+          </div>
         </div>
 
       </div>
 
-      <hr className="line"></hr>
-
       <div className="footer-bottom">
-        © 2026 Slideshare from CMD
+        © {new Date().getFullYear()} PDFVault. All rights reserved.
       </div>
     </footer>
   );
 }
 
-export default Footer;
+export default Footer; 
