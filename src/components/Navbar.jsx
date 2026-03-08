@@ -1,13 +1,13 @@
 import { useState, useEffect } from "react";
 import { FiSearch, FiBell, FiUser } from "react-icons/fi";
-import { useLocation } from "react-router-dom";
+// import { useLocation } from "react-router-dom";
 import Sidebar from "./Sidebar";
 import "../styles/navbar.css";
 
 function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const location = useLocation();
+  // const location = useLocation();
 
   // Detect scroll
   useEffect(() => {
@@ -19,9 +19,9 @@ function Navbar() {
   }, []);
 
   // Close sidebar on route change
-  useEffect(() => {
-    setIsOpen(false);
-  }, [location]);
+  // useEffect(() => {
+  //   setIsOpen(false);
+  // }, [location]);
 
   // Lock body scroll
   useEffect(() => {
