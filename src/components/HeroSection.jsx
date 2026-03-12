@@ -1,16 +1,17 @@
-import "../styles/landing.css";
+import "../styles/HeroSection.css";
 
 function HeroSection() {
   return (
-    <div className="hero">
-      <div className="hero-inner">
+    <section className="hero">
+      <div className="hero-content">
         <h1>
-          Here, there's no such thing <br />
-          <span>as a blank document.</span>
+          Every study material holds knowledge
+          <br />
+          <span>waiting for someone curious to explore it.</span>
         </h1>
 
         <p>
-          Discover new things
+          Find the right PDFs and resources, organized for easier learning.
         </p>
 
         <div className="hero-buttons">
@@ -18,7 +19,7 @@ function HeroSection() {
           <button className="secondary-btn">Upload PDFs</button>
         </div>
       </div>
-    </div>
+    </section>
   );
 }
 
