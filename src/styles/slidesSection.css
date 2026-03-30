@@ -38,3 +38,37 @@
 .recent-container::-webkit-scrollbar {
   display: none;
 }
+
+
+/* Mobile Responsive - Show 1 card at a time */
+@media (max-width: 768px) {
+
+  .recent-section {
+    padding: 30px 4%;
+    border-radius: 15px;
+    margin: 30px 0;
+  }
+
+  .recent-header h2 {
+    font-size: 22px;
+  }
+
+  .recent-header button {
+    width: 34px;
+    height: 34px;
+    font-size: 18px;
+  }
+
+  .recent-container {
+    gap: 0;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+  }
+
+  /* Each card takes full screen width */
+  .recent-container > * {
+    min-width: 100%;
+    scroll-snap-align: start;
+  }
+
+}
